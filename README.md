@@ -243,36 +243,6 @@ npm run start
 npm install
 ```
 
-## 🤝 Contributing
-
-### For Team Members (siddhi2806, maithili2004)
-
-**To sync with latest changes:**
-```bash
-git pull origin main
-```
-
-**To resolve conflicts:**
-```bash
-git stash
-git pull origin main
-git stash pop
-# Resolve any conflicts manually
-git add .
-git commit -m "Merge latest changes"
-git push origin main
-```
-
-**Working on features:**
-```bash
-git checkout -b feature-name
-# Make changes
-git add .
-git commit -m "Add new feature"
-git push origin feature-name
-# Create pull request
-```
-
 ## 📈 Performance & Optimization
 
 - **Sequential Processing**: Screenshots are generated one by one to prevent system overload
@@ -280,21 +250,6 @@ git push origin feature-name
 - **Error Boundaries**: Comprehensive error handling prevents app crashes
 - **Responsive Images**: Optimized screenshot display with Next.js Image component
 - **Graceful Degradation**: App works even without Supabase configuration
-
-## 🔮 Future Enhancements
-
-- [ ] Email notifications for website downtime
-- [ ] Historical uptime tracking and analytics
-- [ ] Custom monitoring intervals
-- [ ] Webhook integrations for alerts
-- [ ] User authentication and multi-tenancy
-- [ ] Mobile app companion
-- [ ] Advanced SSL certificate analytics
-- [ ] Performance score tracking
-
-## 📝 License
-
-This project is open source and available under the MIT License.
 
 ## 🙏 Acknowledgments
 
@@ -313,4 +268,5 @@ If you encounter any issues:
 4. Ensure all dependencies are installed correctly
 
 ---
+
 
